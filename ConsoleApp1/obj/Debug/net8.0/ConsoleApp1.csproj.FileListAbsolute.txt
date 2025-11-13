@@ -1,0 +1,78 @@
+C:\Users\VangHD\source\repos\ConsoleApp1\ConsoleApp1\bin\Debug\net8.0\ConsoleApp1.exe
+C:\Users\VangHD\source\repos\ConsoleApp1\ConsoleApp1\bin\Debug\net8.0\ConsoleApp1.deps.json
+C:\Users\VangHD\source\repos\ConsoleApp1\ConsoleApp1\bin\Debug\net8.0\ConsoleApp1.runtimeconfig.json
+C:\Users\VangHD\source\repos\ConsoleApp1\ConsoleApp1\bin\Debug\net8.0\ConsoleApp1.dll
+C:\Users\VangHD\source\repos\ConsoleApp1\ConsoleApp1\bin\Debug\net8.0\ConsoleApp1.pdb
+C:\Users\VangHD\source\repos\ConsoleApp1\ConsoleApp1\obj\Debug\net8.0\ConsoleApp1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\VangHD\source\repos\ConsoleApp1\ConsoleApp1\obj\Debug\net8.0\ConsoleApp1.AssemblyInfoInputs.cache
+C:\Users\VangHD\source\repos\ConsoleApp1\ConsoleApp1\obj\Debug\net8.0\ConsoleApp1.AssemblyInfo.cs
+C:\Users\VangHD\source\repos\ConsoleApp1\ConsoleApp1\obj\Debug\net8.0\ConsoleApp1.csproj.CoreCompileInputs.cache
+C:\Users\VangHD\source\repos\ConsoleApp1\ConsoleApp1\obj\Debug\net8.0\ConsoleApp1.dll
+C:\Users\VangHD\source\repos\ConsoleApp1\ConsoleApp1\obj\Debug\net8.0\refint\ConsoleApp1.dll
+C:\Users\VangHD\source\repos\ConsoleApp1\ConsoleApp1\obj\Debug\net8.0\ConsoleApp1.pdb
+C:\Users\VangHD\source\repos\ConsoleApp1\ConsoleApp1\obj\Debug\net8.0\ConsoleApp1.genruntimeconfig.cache
+C:\Users\VangHD\source\repos\ConsoleApp1\ConsoleApp1\obj\Debug\net8.0\ref\ConsoleApp1.dll
+C:\Users\chimg\source\repos\ConsoleApp1\ConsoleApp1\bin\Debug\net8.0\ConsoleApp1.exe
+C:\Users\chimg\source\repos\ConsoleApp1\ConsoleApp1\bin\Debug\net8.0\ConsoleApp1.deps.json
+C:\Users\chimg\source\repos\ConsoleApp1\ConsoleApp1\bin\Debug\net8.0\ConsoleApp1.runtimeconfig.json
+C:\Users\chimg\source\repos\ConsoleApp1\ConsoleApp1\bin\Debug\net8.0\ConsoleApp1.dll
+C:\Users\chimg\source\repos\ConsoleApp1\ConsoleApp1\bin\Debug\net8.0\ConsoleApp1.pdb
+C:\Users\chimg\source\repos\ConsoleApp1\ConsoleApp1\obj\Debug\net8.0\ConsoleApp1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\chimg\source\repos\ConsoleApp1\ConsoleApp1\obj\Debug\net8.0\ConsoleApp1.AssemblyInfoInputs.cache
+C:\Users\chimg\source\repos\ConsoleApp1\ConsoleApp1\obj\Debug\net8.0\ConsoleApp1.AssemblyInfo.cs
+C:\Users\chimg\source\repos\ConsoleApp1\ConsoleApp1\obj\Debug\net8.0\ConsoleApp1.csproj.CoreCompileInputs.cache
+C:\Users\chimg\source\repos\ConsoleApp1\ConsoleApp1\obj\Debug\net8.0\ConsoleApp1.dll
+C:\Users\chimg\source\repos\ConsoleApp1\ConsoleApp1\obj\Debug\net8.0\refint\ConsoleApp1.dll
+C:\Users\chimg\source\repos\ConsoleApp1\ConsoleApp1\obj\Debug\net8.0\ConsoleApp1.pdb
+C:\Users\chimg\source\repos\ConsoleApp1\ConsoleApp1\obj\Debug\net8.0\ConsoleApp1.genruntimeconfig.cache
+C:\Users\chimg\source\repos\ConsoleApp1\ConsoleApp1\obj\Debug\net8.0\ref\ConsoleApp1.dll
+D:\ConsoleApp1\ConsoleApp1\bin\Debug\net8.0\ConsoleApp1.exe
+D:\ConsoleApp1\ConsoleApp1\bin\Debug\net8.0\ConsoleApp1.deps.json
+D:\ConsoleApp1\ConsoleApp1\bin\Debug\net8.0\ConsoleApp1.runtimeconfig.json
+D:\ConsoleApp1\ConsoleApp1\bin\Debug\net8.0\ConsoleApp1.dll
+D:\ConsoleApp1\ConsoleApp1\bin\Debug\net8.0\ConsoleApp1.pdb
+D:\ConsoleApp1\ConsoleApp1\bin\Debug\net8.0\Microsoft.Extensions.Configuration.dll
+D:\ConsoleApp1\ConsoleApp1\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\ConsoleApp1\ConsoleApp1\bin\Debug\net8.0\Microsoft.Extensions.Configuration.FileExtensions.dll
+D:\ConsoleApp1\ConsoleApp1\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Json.dll
+D:\ConsoleApp1\ConsoleApp1\bin\Debug\net8.0\Microsoft.Extensions.Configuration.UserSecrets.dll
+D:\ConsoleApp1\ConsoleApp1\bin\Debug\net8.0\Microsoft.Extensions.FileProviders.Abstractions.dll
+D:\ConsoleApp1\ConsoleApp1\bin\Debug\net8.0\Microsoft.Extensions.FileProviders.Physical.dll
+D:\ConsoleApp1\ConsoleApp1\bin\Debug\net8.0\Microsoft.Extensions.FileSystemGlobbing.dll
+D:\ConsoleApp1\ConsoleApp1\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll
+D:\ConsoleApp1\ConsoleApp1\obj\Debug\net8.0\ConsoleApp1.csproj.AssemblyReference.cache
+D:\ConsoleApp1\ConsoleApp1\obj\Debug\net8.0\ConsoleApp1.GeneratedMSBuildEditorConfig.editorconfig
+D:\ConsoleApp1\ConsoleApp1\obj\Debug\net8.0\ConsoleApp1.AssemblyInfoInputs.cache
+D:\ConsoleApp1\ConsoleApp1\obj\Debug\net8.0\ConsoleApp1.AssemblyInfo.cs
+D:\ConsoleApp1\ConsoleApp1\obj\Debug\net8.0\ConsoleApp1.csproj.CoreCompileInputs.cache
+D:\ConsoleApp1\ConsoleApp1\obj\Debug\net8.0\ConsoleA.CB28C8CC.Up2Date
+D:\ConsoleApp1\ConsoleApp1\obj\Debug\net8.0\ConsoleApp1.dll
+D:\ConsoleApp1\ConsoleApp1\obj\Debug\net8.0\refint\ConsoleApp1.dll
+D:\ConsoleApp1\ConsoleApp1\obj\Debug\net8.0\ConsoleApp1.pdb
+D:\ConsoleApp1\ConsoleApp1\obj\Debug\net8.0\ConsoleApp1.genruntimeconfig.cache
+D:\ConsoleApp1\ConsoleApp1\obj\Debug\net8.0\ref\ConsoleApp1.dll
+D:\New folder (2)\practice-coding\ConsoleApp1\bin\Debug\net8.0\ConsoleApp1.exe
+D:\New folder (2)\practice-coding\ConsoleApp1\bin\Debug\net8.0\ConsoleApp1.deps.json
+D:\New folder (2)\practice-coding\ConsoleApp1\bin\Debug\net8.0\ConsoleApp1.runtimeconfig.json
+D:\New folder (2)\practice-coding\ConsoleApp1\bin\Debug\net8.0\ConsoleApp1.dll
+D:\New folder (2)\practice-coding\ConsoleApp1\bin\Debug\net8.0\ConsoleApp1.pdb
+D:\New folder (2)\practice-coding\ConsoleApp1\bin\Debug\net8.0\Microsoft.Extensions.Configuration.dll
+D:\New folder (2)\practice-coding\ConsoleApp1\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\New folder (2)\practice-coding\ConsoleApp1\bin\Debug\net8.0\Microsoft.Extensions.Configuration.FileExtensions.dll
+D:\New folder (2)\practice-coding\ConsoleApp1\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Json.dll
+D:\New folder (2)\practice-coding\ConsoleApp1\bin\Debug\net8.0\Microsoft.Extensions.Configuration.UserSecrets.dll
+D:\New folder (2)\practice-coding\ConsoleApp1\bin\Debug\net8.0\Microsoft.Extensions.FileProviders.Abstractions.dll
+D:\New folder (2)\practice-coding\ConsoleApp1\bin\Debug\net8.0\Microsoft.Extensions.FileProviders.Physical.dll
+D:\New folder (2)\practice-coding\ConsoleApp1\bin\Debug\net8.0\Microsoft.Extensions.FileSystemGlobbing.dll
+D:\New folder (2)\practice-coding\ConsoleApp1\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll
+D:\New folder (2)\practice-coding\ConsoleApp1\obj\Debug\net8.0\ConsoleApp1.csproj.AssemblyReference.cache
+D:\New folder (2)\practice-coding\ConsoleApp1\obj\Debug\net8.0\ConsoleApp1.GeneratedMSBuildEditorConfig.editorconfig
+D:\New folder (2)\practice-coding\ConsoleApp1\obj\Debug\net8.0\ConsoleApp1.AssemblyInfoInputs.cache
+D:\New folder (2)\practice-coding\ConsoleApp1\obj\Debug\net8.0\ConsoleApp1.AssemblyInfo.cs
+D:\New folder (2)\practice-coding\ConsoleApp1\obj\Debug\net8.0\ConsoleApp1.csproj.CoreCompileInputs.cache
+D:\New folder (2)\practice-coding\ConsoleApp1\obj\Debug\net8.0\ConsoleA.CB28C8CC.Up2Date
+D:\New folder (2)\practice-coding\ConsoleApp1\obj\Debug\net8.0\ConsoleApp1.dll
+D:\New folder (2)\practice-coding\ConsoleApp1\obj\Debug\net8.0\refint\ConsoleApp1.dll
+D:\New folder (2)\practice-coding\ConsoleApp1\obj\Debug\net8.0\ConsoleApp1.pdb
+D:\New folder (2)\practice-coding\ConsoleApp1\obj\Debug\net8.0\ConsoleApp1.genruntimeconfig.cache
+D:\New folder (2)\practice-coding\ConsoleApp1\obj\Debug\net8.0\ref\ConsoleApp1.dll
